@@ -1,4 +1,4 @@
-**Android Country Picker** started with the data from **[Country Code Picker](https://github.com/hbb20/CountryCodePickerProject)**. So some of those translations were translated manually by native speaker and others were translated with some tool like Google Translator which is not always accurate. Unfortunately, we do not have any translation verification tracker for Country Code Picker. In order to make developers more confident while using *Android Country Picker*, we added translation verification tags with this repo. 
+**Android Country Picker** started with the data from **[Country Code Picker](https://github.com/hbb20/CountryCodePickerProject)**. Some of the translations were translated manually by native speaker and others were translated with some tool like Google Translator which is not always accurate. Unfortunately, we do not have any translation verification tracker for Country Code Picker. In order to make  *Android Country Picker* more reliable, we added translation verification tags with this repo. 
 
 ### Interested in translation contributions?
 If you feel good about open source contribution and want to continually contribute to *Android Country Picker* with translations, please become Continuous Contributor. //todo add link here
@@ -22,7 +22,7 @@ Here is how you can correct and verify translations.
     - In this screen, it will show issues (including missing translations) grouped by file.
     - Locate your language file name in the list and check.
     - For example,
-      - <img src="https://user-images.githubusercontent.com/4918760/65560804-4bb8b880-defd-11e9-8f59-69ea1a9f43e5.png" width="200">
+      - <img src="https://user-images.githubusercontent.com/4918760/65560804-4bb8b880-defd-11e9-8f59-69ea1a9f43e5.png" width="300">
       - File for english has no problem
       - Dutch and Farsi need translation verifications.
 4. Find your language file
@@ -40,5 +40,5 @@ Here is how you can correct and verify translations.
     - After verifying all the translations, you should see green check with your file name.
     - For example,
       - After verifying all `Dutch` translations, status of `cp_dutch.xml` will turn green.
-      - <img src="https://user-images.githubusercontent.com/4918760/65561138-9555d300-defe-11e9-8ba7-7bcfb04d4dfd.png" width="200">
+      - <img src="https://user-images.githubusercontent.com/4918760/65561138-9555d300-defe-11e9-8ba7-7bcfb04d4dfd.png" width="300">
 8. Create a Pull Request to `develop` branch of `hbb20/AndroidCountryPicker` repository.
