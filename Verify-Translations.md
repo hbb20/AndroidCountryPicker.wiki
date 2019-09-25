@@ -6,7 +6,7 @@ If you feel good about open source contribution and want to continually contribu
 
 Here is how you can correct and verify translations.
 1. Clone Project
-    - [Continuous Contributor](addlink) 
+    - [Continuous Contributor](todo:addlink) 
         - Since you have write access, [clone](https://help.github.com/en/articles/cloning-a-repository) the [Android Country Picker](https://github.com/hbb20/AndroidCountryPicker).
     - One time contributors:
         - [Fork](https://help.github.com/en/articles/fork-a-repo) the [Android Country Picker](https://github.com/hbb20/AndroidCountryPicker).
@@ -27,17 +27,18 @@ Here is how you can correct and verify translations.
       - Dutch and Farsi need translation verifications.
 4. Find your language file
     - Translation files placed under `countrypicker/src/main/res/raw` folder. Check [📂 in repo](https://github.com/hbb20/AndroidCountryPicker/tree/develop/countrypicker/src/main/res/raw).
-    - Open file with name `cp_<language>.xml`. e.g `cp_english.xml` for english translations.
+    - Open file with name `cp_<language>.xml`. e.g `cp_dutch.xml` for dutch translations.
 5. Find unverified translations
     - Find entries with `verified="N"` are unverified.
 6. Verify Translations
     - Correct exiting translation. (Of course do nothing if it's already a correct translation)
-    - Then change translation status from **N** to **Y**. (``verified="Y"``). This means you verify that, given translation is valid.
+    - Change translation status from **N** to **Y**. (``verified="Y"``). 
+        - This means you verify that, given translation is valid.
     - Repeat for all unverified entries.
 7. Check
     - Re-run the project
-    - Check `TestActivity` to see updated status.
     - After verifying all the translations, you should see green check with your file name.
     - For example,
       - After verifying all `Dutch` translations, status of `cp_dutch.xml` will turn green.
       - <img src="https://user-images.githubusercontent.com/4918760/65561138-9555d300-defe-11e9-8ba7-7bcfb04d4dfd.png" width="200">
+8. Create a Pull Request to `develop` branch of `hbb20/AndroidCountryPicker` repository.
