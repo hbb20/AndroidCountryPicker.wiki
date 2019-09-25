@@ -9,7 +9,7 @@ If you feel good about open source contribution and want to continually contribu
 Here is how you can correct and verify translations.
 1. Clone Project
     - Continuous Contributor [(see how to become one?)](https://github.com/hbb20/AndroidCountryPicker/wiki/Continuous-Contributor-(Translation)) 
-        - Since you have write access, [clone](https://help.github.com/en/articles/cloning-a-repository) the [Android Country Picker](https://github.com/hbb20/AndroidCountryPicker).
+        - [clone](https://help.github.com/en/articles/cloning-a-repository) the [Android Country Picker](https://github.com/hbb20/AndroidCountryPicker).
     - One time contributors:
         - [Fork](https://help.github.com/en/articles/fork-a-repo) the [Android Country Picker](https://github.com/hbb20/AndroidCountryPicker).
         - [Clone](https://help.github.com/en/articles/cloning-a-repository) the forked project.
