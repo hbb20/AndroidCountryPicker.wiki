@@ -1,4 +1,6 @@
-**Android Country Picker** started with the data from **[Country Code Picker](https://github.com/hbb20/CountryCodePickerProject)**. Some of the translations were translated manually by native speaker and others were translated with some tool like Google Translator which is not always accurate. Unfortunately, we do not have any translation verification tracker for Country Code Picker. In order to make  *Android Country Picker* more reliable, we added translation verification tags with this repo. 
+**Android Country Picker** started with the data from **[Country Code Picker](https://github.com/hbb20/CountryCodePickerProject)**. Some of the translations were translated manually by native speaker and others were translated with some tool like Google Translator which is not always accurate. Unfortunately, we do not have any translation verification tracker for Country Code Picker. In order to make  *Android Country Picker* more reliable, we added translation verification tags with this repo.
+
+ <img src="https://user-images.githubusercontent.com/4918760/65563855-34cb9380-df08-11e9-9e8e-9a6bcfa09af8.png" height="200">
 
 ### Interested in translation contributions?
 If you feel good about open source contribution and want to continually contribute to *Android Country Picker* with translations, please become [Continuous Contributor](https://github.com/hbb20/AndroidCountryPicker/wiki/Continuous-Contributor-(Translation)).
