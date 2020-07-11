@@ -6,7 +6,7 @@ For some reason, if you don't want to use default [Country Picker View](https://
              // todo: you code based on selected country
          }
      ```
-    - <img width="200" src="https://user-images.githubusercontent.com/4918760/85957583-cbbbf500-b94b-11ea-88ba-ff693083a598.png">
+    - <img width="200" src="https://user-images.githubusercontent.com/4918760/87219146-18250e80-c316-11ea-8beb-fe3ed7367ed8.png">
 
 2. Customization:
     ```kotlin
@@ -31,3 +31,23 @@ For some reason, if you don't want to use default [Country Picker View](https://
             // do something with selected country
         }
     ```
+
+    - <img width="200" src="https://user-images.githubusercontent.com/4918760/87219058-700f4580-c315-11ea-96a5-fed0688734ef.png">
+
+    - All these extension function parameters sets attribute of CPDialogConfig (TODO: Add lint), CPListConfig (TODO: Add link) and CPRowConfig (TODO: Add link)
+    - Read more about:
+        - [customMasterCountries](TODO: add link)
+        - [customExcludedCountries](TODO: add link)
+        - [countryFileReader](TODO: add link)
+        - [useCache](TODO: add link)
+        - [customDataStoreModifier](TODO: add link)
+        - [CPFlagProvider](TODO: add link)
+        - [mainTextGenerator](TODO: add link)
+        - [secondaryTextGenerator](TODO: add link)
+        - [highlightedTextGenerator](TODO: add link)
+        - [preferredCountryCodes](TODO: add link)
+        - [dialogViewIds](TODO: add link)
+        - [allowSearch](TODO: add link)
+        - [allowClearSelection](TODO: add link)
+        - [showTitle](TODO: add link)
+        - [showFullScreen](TODO: add link)
