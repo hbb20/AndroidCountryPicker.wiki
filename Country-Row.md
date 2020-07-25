@@ -1,4 +1,3 @@
-# Country Row
 Country Row is the country item that you see inside the recycler view / list. It can be customized using `CPRowConfig` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)). Since it's embeded part of the recycler view, `CPRecyclerViewHelper` [todo: add link] will take in an instance of `CPRowConfig`.
 
   <img width="400" src="https://user-images.githubusercontent.com/4918760/88459556-91168100-ce53-11ea-9ba3-17b4852ee8a0.png"> 
