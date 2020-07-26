@@ -45,7 +45,7 @@ To load country list using Extension function (todo: add link) keeps your code c
         val cpRecyclerViewHelper = CPRecyclerViewHelper(
             cpDataStore = cpDataStore, // required
             cpListConfig = cpListConfig, // Default: CPListConfig()
-            cpRowConfig = cpRowConfig, // Default: CPRowConfig()
+            cpRowConfig = cpRowConfig // Default: CPRowConfig()
         ){ selectedCountry: CPCountry ->
             // required: handle selected country
         }
