@@ -1,4 +1,4 @@
-If [Country Picker Dialog](https://github.com/hbb20/AndroidCountryPicker/wiki/Country-Picker-Dialog) does not enough for you, then you can load country list in your own RecyclerView using extension function (todo: add link) or CPRecyclerViewHelper.
+If [Country Picker Dialog](https://github.com/hbb20/AndroidCountryPicker/wiki/Country-Picker-Dialog) is not enough for you and you want to load country list in your RecyclerView then you can do it using extension function (todo: add link) or CPRecyclerViewHelper (todo: add link).
 
 <img width="500" src="https://user-images.githubusercontent.com/4918760/88465636-dce01f00-ce81-11ea-9220-7e3ce0cd8b26.png"/>
 
