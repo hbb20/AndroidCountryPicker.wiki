@@ -12,27 +12,75 @@ With Kotlin in action, you can launch dialog using,
    }
 ```
 
-<img height=600 src="https://user-images.githubusercontent.com/4918760/88499407-f4530100-cf82-11ea-9298-ac1e6bb5b2d0.png"/>
+<img width=1000 src="https://user-images.githubusercontent.com/4918760/88499407-f4530100-cf82-11ea-9298-ac1e6bb5b2d0.png"/>
+
+- Read more about [Data Store Configuration](todo: add link)
+- Read more about [CP List Configuration](https://github.com/hbb20/AndroidCountryPicker/wiki/Country-List-(RecyclerView)#configuration---cplistconfigsource)
+- Read more about [CP Row Configuration](https://github.com/hbb20/AndroidCountryPicker/wiki/Country-Row#configuration---cplistconfig-source)
+- Read more about [CP Dialog Configuration](todo: add link) - below
+
+### Configuration - `CPDialogConfig` [source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPDialogConfig.kt)
+
+#### cpDialogViewIds
+- This can be used to apply your custom dialog layout when dialog is launched.
+- By default, it uses default `cp_dialog.xml` and it's children views
+- To use your custom layout do following
+  1. Create a layout file (e.g. `custom_cp_dialog.xml`)
+  1. Add following view(s) with custom IDs - _these view IDs will be used later_
+     1. RecyclerView
+     1. TextView for dialog title _(optional)_
+     1. EditText for filter query _(optional)_
+     1. ImageView to clear edit text _(optional)_
+     1. Button to clear selection _(optional)_
+  1. Create instance of `CPDialogViewIds` using these view IDs 
+      - ```kotlin
+        val cpDialogViewIds = CPDialogViewIds(
+            R.layout.id_of_layout_file,
+            R.id.id_of_recyclerView,
+            R.id.id_of_title_textview, // optional
+            R.id.id_of_filter_editText, // optional
+            R.id.id_of_clearQuery_imageView, // optional
+            R.id.id_of_clearSelection_button // optional
+        )
+        ```
+  1. Provide this `cpDialogViewIds` through extension functions [todo: add link] or `CPDialogHelper` [todo: add link].
+
+
+#### allowSearch
+- Enable / disable search feature
+- By default, search is `enabled`
+- Options
+  - `allowSearch = true` to enable search
+  - `allowSearch = false` to disable search
+- Provide this through extension functions [todo: add link] or `CPDialogHelper` [todo: add link].
+
+#### allowClearSelection
+- Show / hide `Clear Selection` button
+- By default, `showTitle = false`
+- When user click on `Clear Selection` button, callback will be triggered with `selectedCountry = null`
+- Options
+  - `allowClearSelection = true` to show `Clear Selection` button
+  - `allowClearSelection = false` to hide `Clear Selection` button
+- Provide this through extension functions [todo: add link] or `CPDialogHelper` [todo: add link].
 
 
 
+#### showTitle
+- Show / hide dialog `title`
+- By default, `showTitle = true`
+- Options
+  - `showTitle = true` to show dialog `title`
+  - `showTitle = false` to hide dialog `title`
+- Provide this through extension functions [todo: add link] or `CPDialogHelper` [todo: add link].
 
-- <img width="200" src="https://user-images.githubusercontent.com/4918760/87219058-700f4580-c315-11ea-96a5-fed0688734ef.png">
-
-    - All these extension function parameters sets attribute of CPDialogConfig (TODO: Add lint), CPListConfig (TODO: Add link) and CPRowConfig (TODO: Add link)
-    - Read more about:
-        - [customMasterCountries](TODO: add link)
-        - [customExcludedCountries](TODO: add link)
-        - [countryFileReader](TODO: add link)
-        - [useCache](TODO: add link)
-        - [customDataStoreModifier](TODO: add link)
-        - [CPFlagProvider](TODO: add link)
-        - [mainTextGenerator](TODO: add link)
-        - [secondaryTextGenerator](TODO: add link)
-        - [highlightedTextGenerator](TODO: add link)
-        - [preferredCountryCodes](TODO: add link)
-        - [dialogViewIds](TODO: add link)
-        - [allowSearch](TODO: add link)
-        - [allowClearSelection](TODO: add link)
-        - [showTitle](TODO: add link)
-        - [showFullScreen](TODO: add link)
+#### showFullScreen
+- Show regular size / full size dialog
+- By default, `showFullScreen = false`
+- Options
+  - `showFullScreen = true` to show full screen dialog
+  - `showFullScreen = false` to show regular size dialog
+- Provide this through extension functions [todo: add link] or `CPDialogHelper` [todo: add link].
+- Example:
+  - <img height=400 src="https://user-images.githubusercontent.com/4918760/88988726-e8bf4d00-d296-11ea-9c08-f3d9042721f7.png"/>
+- Notes
+  - Do not use fullScreen if you have small master country list that do not fill entire screen.
