@@ -5,7 +5,7 @@ Country Row is the country item that you see inside the recycler view / list. It
   <img width="400" src="https://user-images.githubusercontent.com/4918760/88459737-ce2f4300-ce54-11ea-96df-2da092bcce5a.png">
 
 
-## Customization
+## Configuration - `CPListConfig` [source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)
 
 ### Flag
 - By default, country's emoji flag is loaded
