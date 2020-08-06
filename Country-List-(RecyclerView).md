@@ -34,7 +34,7 @@ To load country list using Extension function (todo: add link) keeps your code c
 
 ```kotlin
         // Check CPDataStoreGenerator for available configuration
-        val cpDataStore = CPDataStoreGenerator.generate(this)
+        val cpDataStore = CPDataStoreGenerator.generate(context)
 
         // Check CPListConfig for available configuration
         val cpListConfig = CPListConfig()
