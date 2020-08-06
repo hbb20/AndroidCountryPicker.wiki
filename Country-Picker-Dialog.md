@@ -84,3 +84,38 @@ With Kotlin in action, you can launch dialog using,
   - <img height=400 src="https://user-images.githubusercontent.com/4918760/88988726-e8bf4d00-d296-11ea-9c08-f3d9042721f7.png"/>
 - Notes
   - Do not use fullScreen if you have small master country list that do not fill entire screen.
+
+### Launch using `CPDialogHelper` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/dialog/CPDialogHelper.kt))
+To launch dialog using Extension function (todo: add link) keeps your code clean. If you want more granular control over instance creation, then you can do following:
+
+```kotlin
+        // Check CPDataStoreGenerator for available configuration
+        val cpDataStore = CPDataStoreGenerator.generate(context)
+
+        // Check CPListConfig for available configuration
+        val cpListConfig = CPListConfig()
+
+        // Check CPRowConfig for available configuration
+        val cpRowConfig: CPRowConfig = CPRowConfig()
+
+        // Check CPDialogConfig for available configuration
+        val cpDialogConfig: CPDialogConfig = CPDialogConfig()
+
+        // Prepare dialogHelper
+        val cpDialogHelper = CPDialogHelper(
+            cpDataStore = cpDataStore, // required
+            cpListConfig = cpListConfig, // Default: CPListConfig()
+            cpRowConfig = cpRowConfig, // Default: CPRowConfig()
+            cpDialogConfig = cpDialogConfig // Default: CPDialogConfig()
+        ){ selectedCountry: CPCountry? ->
+            // required: handle selected country
+            // note: this is nullable to support clear selection
+        }
+
+        // prepare dialog instance
+        val dialog = cpDialogHelper.createDialog(context)
+        
+        // show dialog
+        dialog.show()
+
+```
