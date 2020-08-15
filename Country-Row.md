@@ -17,7 +17,7 @@ Country Row is the country item that you see inside the recycler view / list. It
 ### Primary Text
 - By default, country's name is set as primary text.
 - How to provide custom primary text?
-  - `CPRowConfig` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)) takes an lambda `primaryTextGenerator` which is responsible for generating primary text using `CPCountry` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt)).
+  - `CPRowConfig` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)) takes a lambda `primaryTextGenerator` which is responsible for generating primary text using `CPCountry` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt)).
   - Check [source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt) of `CPCountry` to find all the properties that you can use to generate this.
 - Example
    - <img width=300 src="https://user-images.githubusercontent.com/4918760/88460425-662f2b80-ce59-11ea-91ac-702d6d570959.png">
@@ -31,7 +31,7 @@ Country Row is the country item that you see inside the recycler view / list. It
 ### Secondary Text
 - By default, secondary text is `null` (that's why hidden)
 - How to provide custom secondary text?
-  - `CPRowConfig` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)) takes an lambda `secondaryTextGenerator` which is responsible for generating secondary text using `CPCountry` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt)).
+  - `CPRowConfig` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)) takes a lambda `secondaryTextGenerator` which is responsible for generating secondary text using `CPCountry` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt)).
   - Check [source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt) of `CPCountry` to find all the properties that you can use to generate this.
 - Example
    - <img width=300 src="https://user-images.githubusercontent.com/4918760/88460633-c5da0680-ce5a-11ea-9cbc-f56ef18885a6.png">
@@ -45,7 +45,7 @@ Country Row is the country item that you see inside the recycler view / list. It
 ### Highlighted Text
 - By default, highlighted text is `null` (that's why hidden)
 - How to provide custom highlighted text?
-  - `CPRowConfig` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)) takes an lambda `highlightedTextGenerator` which is responsible for generating secondary text using `CPCountry` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt)).
+  - `CPRowConfig` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPRowConfig.kt)) takes a lambda `highlightedTextGenerator` which is responsible for generating secondary text using `CPCountry` ([source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt)).
   - Check [source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/models/CPCountry.kt) of `CPCountry` to find all the properties that you can use to generate this.
 - Example
    - <img width=300 src="https://user-images.githubusercontent.com/4918760/88460803-1867f280-ce5c-11ea-9dd7-04492deee548.png">
