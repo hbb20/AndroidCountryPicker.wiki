@@ -85,7 +85,25 @@ private fun setupCountryPickerView() {
         // countryPicker.cpViewHelper.cpRowConfig.
     }
 ```
+### Listen to country selection
+1. Listen through `LiveData`
 
+    ```kotlin
+     countryPickerView.cpViewHelper.selectedCountry.observe(
+            lifecycleOwner,
+            Observer { selectedCountry: CPCountry? ->
+                // your code to handle selected country
+            }
+      )
+    ```
+
+2. Listen through `callback`
+   ```kotlin
+   cpViewHelper.onCountryChangedListener = { selectedCountry: CPCountry? ->
+      // your code to handle selected country
+   }
+
+    ```
 ### Child views of Country Picker View
 - Access child views to modify them for your needs
 <img height=300 src="https://user-images.githubusercontent.com/4918760/90842502-aed4ea00-e31c-11ea-9021-a4575bf368b6.png"/>
