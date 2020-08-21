@@ -9,25 +9,41 @@ Here is an simplest XML
 
 ```
 
+### Available XML Configuration
 
+```xml
+    <com.hbb20.CountryPickerView
+        android:id="@+id/countryPicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cp_initialSelectionMode="empty/specificCountry/autoDetectCounty"
+        app:cp_initialSpecificCountry="alpha2/alpha3"
+        app:cp_autoDetectSources="LOCALE_NETWORK_SIM"
+        app:cpDialog_allowClearSelection="true/false"
+        app:cpDialog_allowSearch="true/false"
+        app:cpDialog_showFullScreen="true/false"
+        app:cpDialog_showTitle="true/false"
+        app:cpList_preferredCountryCodes="comma separated alpha2/alpha3"
+     />
+```
 
-## Configuration:
+### CPViewConfig [Source](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/java/com/hbb20/countrypicker/config/CPViewConfig.kt)
 
-**1. Initial Selection Mode**
-  - There are total 3 initial selection modes
+**initialSelection**
+- Initial selection value can be `EmptySelection`, `AutoDetectCountry()`, `SpecificCountry(alphaCode)`
+- `XML` Add following attributes to configure initial selection
      1. **Empty (empty selection)** - _Default_
         - Add following ```app:cp_initialSelectionMode="empty"``` to XML
-        - <img height="50" src="https://user-images.githubusercontent.com/4918760/85956988-c019ff80-b946-11ea-858b-415f794d90da.png">
+        - <img height="150" src="https://user-images.githubusercontent.com/4918760/90839648-433b4e80-e315-11ea-977f-c624e34b781c.png">
         - Initial selected country will be `null` and place holder text will be shown 
         - To override this placeholder text, add a string resource with name=`cp_selection_placeholder` (_Default value = "Country"_) 
-        - <img height="50" src="https://user-images.githubusercontent.com/4918760/85957053-3fa7ce80-b947-11ea-926a-cd6ef9553c61.png">
+        - <img height="150" src="https://user-images.githubusercontent.com/4918760/90839656-49312f80-e315-11ea-9d71-4ebdfde720c4.png">
      2. **AutoDetect (Detect country)**
         - Add following ```app:cp_initialSelectionMode="autoDetectCounty"``` to XML
         - CP can detect country using SIM / NETWORK / LOCALE.
         - Default order for detection is SIM_NETWORK_LOCALE (Means first it will try to detect country using SIM. If it fails, then try from NETWORK. If it fails, then try from LOCALE.)
-        - <img height="50" src="https://user-images.githubusercontent.com/4918760/85956811-9b715800-b945-11ea-8dc0-29f3d1144a62.png">
+        - <img height="150" src="https://user-images.githubusercontent.com/4918760/90839634-3b7baa00-e315-11ea-9c24-f654088ba03f.png">
         - Detection source order can be changed using `app:cp_autoDetectSources="SIM_ONLY"` (Any combination can be selected)
-        - <img width="300" alt="Screen Shot 2020-06-27 at 17 08 20" src="https://user-images.githubusercontent.com/4918760/85956429-1b49f300-b943-11ea-972d-b5a79ae10aed.png">
      3. **Specific Country (A particular country)**
         - If you want to set a specific country initially then add following
            ```
@@ -35,9 +51,46 @@ Here is an simplest XML
                app:cp_initialSpecificCountry="IN"
            ``` 
           XML that will set the initial mode and specify alpha2 / alpha3 code of the country
-        - <img height="50" src="https://user-images.githubusercontent.com/4918760/85957334-b34adb00-b949-11ea-8df9-d541d6914004.png">
+        - <img height="150" src="https://user-images.githubusercontent.com/4918760/90839843-b93fb580-e315-11ea-9e87-6bf97bd269eb.png">
 
-        
+**viewTextGenerator**
+- Lambda that takes `CPCountry` in and returns a `String` to show on CountryPickerView
+- By default it returns `cpCountry.name`
 
+**cpFlagProvider**
+- This is the flag provider for country. If you want to use custom flag images, pass your customFlagProvider (extended from `CPFlagImageProvider`) for this property
+- `DefaultEmojiFlagProvider` is the default flag provider.
+- Flag is hidden when `flagProvider = null`
 
+### How to configure view/dialog/country list programmatically
 
+```kotlin
+private fun setupCountryPickerView() {
+        val countryPicker = findViewById<CountryPickerView>(R.id.countryPicker)
+
+        // Modify CPViewConfig if you need. Access cpViewConfig through `cpViewHelper`
+        countryPicker.cpViewHelper.cpViewConfig.viewTextGenerator = { cpCountry: CPCountry ->
+            "${cpCountry.name} (${cpCountry.alpha2})"
+        }
+        // make sure to refresh view once view configuration is changed
+        countryPicker.cpViewHelper.refreshView()
+
+        // Modify CPDialogConfig if you need. Access cpDialogConfig through `countryPicker.cpViewHelper`
+        // countryPicker.cpViewHelper.cpDialogConfig.
+
+        // Modify CPListConfig if you need. Access cpListConfig through `countryPicker.cpViewHelper`
+        // countryPicker.cpViewHelper.cpListConfig.
+
+        // Modify CPRowConfig if you need. Access cpRowConfig through `countryPicker.cpViewHelper`
+        // countryPicker.cpViewHelper.cpRowConfig.
+    }
+```
+
+### Child views of Country Picker View
+- Access child views to modify them for your needs
+<img height=300 src="https://user-images.githubusercontent.com/4918760/90842502-aed4ea00-e31c-11ea-9021-a4575bf368b6.png"/>
+
+- Country Info TextView : `countryPickerView.tvCountryInfo`
+- Dropdown ImageView : `countyPickerView.imgDropDownIcon`
+- Emoji Flag TextView (For Emoji Flags): `countyPickerView.tvEmojiFlag`
+- Flag ImageView (For Flag Images): `countyPickerView.imgFlag`
