@@ -25,14 +25,14 @@
   - Generated `cpDataStore` will have all countries except these 4 countries.
 
 ### Override Country Name
-- If these is a typo error in country name, feel free to [create a new issue](https://github.com/hbb20/AndroidCountryPicker/issues/new)
+- If there is a typo error in country name, feel free to [create a new issue](https://github.com/hbb20/AndroidCountryPicker/issues/new)
 - If you want to change some country's name for your project do following
   - By default, country names are picked from string resource from [cp_country_translation.xml](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/res/values/cp_country_translation.xml).
   - Format of string resource key is `cp_$$_name` where `$$` is alpha2 code (block letters) of the country. It will be `cp_AU_name` for Australia (AU).
   - If you add a string resource with this key in your project's app module, then your string resource will be the new name of the country.
 
 ### Override Library Message
-- If these is a typo error in message text, feel free to [create a new issue](https://github.com/hbb20/AndroidCountryPicker/issues/new)
+- If there is a typo error in message text, feel free to [create a new issue](https://github.com/hbb20/AndroidCountryPicker/issues/new)
 - If you want to change message text for your project do following
   - By default, country names are picked from string resource from [cp_message_translation.xml](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/res/values/cp_message_translation.xml).
   - Open [cp_message_translation.xml](https://github.com/hbb20/AndroidCountryPicker/blob/develop/countrypicker/src/main/res/values/cp_message_translation.xml) to find key of the message that you want to override.
