@@ -1,6 +1,6 @@
 Country picker (CP) view is an easy way to integrate country picker in your project.
 
-Here is an simplest XML
+Here is the simplest XML
 ```xml
     <com.hbb20.CountryPickerView
         android:id="@+id/countryPicker"
