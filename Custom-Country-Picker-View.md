@@ -1,4 +1,4 @@
-Designers are creative creatures and may come up with innovative designs. Android Country Picker provides flexibility to design your own UI and then power it through Android Country Picker to make it your Custom Country Picker View.
+Designers are creative souls and may come up with innovative designs. Android Country Picker provides flexibility to design your own UI and then power it through Android Country Picker to make it your Custom Country Picker View.
 
 ### Prepare your custom and innovative UI
 1. Add a container viewGroup (ConstraintLayout/RelativeLayout/LinearLayout etc) which will be your Custom Country Picker View
