@@ -2,7 +2,7 @@
 When png flags are packed with library, it increases library size and eventually it increases your project size (even for project that does not want to use those flags). To avoid this, `Country Picker` library packs only text based Emoji flags by default. You can change flags by providing a `FlagPack`. This FlagPack can be a **custom** one OR one of the **library provided** FlagPacks.
 
 ## 1. Create FlagProvider using FlagPack
-**1. If you wish you use library provided flag pack then pick one of the following**
+**1. If you wish you use library provided flag pack then pick one of the following (well there is only one additional right now)**
   - **a. FlagPack1**
     - Add `implementation("com.hbb20:android-country-picker-flagpack1:X.Y.Z")` [![Add](https://maven-badges.herokuapp.com/maven-central/com.hbb20/android-country-picker-flagpack1/badge.svg?style={style}) ](https://github.com/hbb20/AndroidCountryPicker/blob/develop/CHANGELOG.md)
     - <img width="681" alt="image" src="https://user-images.githubusercontent.com/4918760/129483374-52db713b-e8e1-4ec6-a653-56027d506192.png">
