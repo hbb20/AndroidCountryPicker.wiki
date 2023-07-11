@@ -12,8 +12,14 @@
 
 ### 2. Update `SupportedLanguage.kt`
   - Find `SupportedLanguage.kt` and add new entry for the language. For example, `JAPANESE("JA")`. "JA" is identifier of JAPANESE language. You can find identifier of languages [here](https://developers.google.com/interactive-media-ads/docs/sdks/android/client-side/localization)
-  - <img width="460" alt="image" src="https://user-images.githubusercontent.com/4918760/127784579-3993591e-08d0-4b2b-aa54-542e94193b15.png">
+  - If the language contains region as well for example Chinese Traditional has language code `ZH` and region code `TW`, then the identifier for that would be `ZH-TW`.
+  - TODO-Add image
 
+### 3. Auto-generate "placeholder" data
+  - To help developers add language support easily, there is a gradle task that will generate all the TODO placeholders that needs to be done to complete the language support.
+  - Run task named `generatePlaceholderData`. You can find it in `AndroidCountyPicker` > `Tasks` > `automation`. 
+  - Based on your added language, it will create translation file, figure out missing translations add placeholders that starts with "CP_TODO"
+  - 
 
 ### 3. Check if IP2LOCATION translations exists for your language
   - This library uses official country info and translations from [IP2LOCATION](https://www.ip2location.com)
